@@ -1,0 +1,41 @@
+{
+  "eyebrow": "TẬP 1 · PHIM NGẮN HOẠT HÌNH AI",
+  "title": "500 Anh Em Làng Đại Học",
+  "subtitle": "Một ngày thanh xuân tại KTX Khu B ĐHQG-HCM — từ bình minh cổng chính đến đêm nhạc hội Cầu Hoa Sen LED.",
+  "badge": "TẬP 1 · 500 AE LÀNG ĐẠI HỌC",
+  "intro_sec": 3.0,
+  "outro_sec": 2.8,
+  "outro_eyebrow": "HẾT TẬP 1 · SERIES 500 AE LÀNG ĐẠI HỌC",
+  "outro_title": "Đón xem Tập 2!",
+  "outro_subtitle": "Khám phá bản 3D tương tác tại manhtai10xd114-bit.github.io/ktx-khu-b-cycle-3d",
+  "scenes": [
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep1_scene1_1798797223162.jpg",
+      "tag": "CẢNH 1 / 4 · BÌNH MINH KTX KHU B",
+      "subtitle": "Sáng sớm ở Làng Đại học, nắng vàng xuyên qua hàng phượng vĩ — nơi bao ước mơ sinh viên bắt đầu.",
+      "duration": 6.5,
+      "motion": "zoom_in_left"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep1_scene2_1798797224084.jpg",
+      "tag": "CẢNH 2 / 4 · ĐẠI LỘ 500 ANH EM",
+      "subtitle": "Hàng trăm anh em cùng đạp xe dưới hàng cờ đỏ sao vàng, rộn ràng cả một góc trời Thủ Đức.",
+      "duration": 6.5,
+      "motion": "zoom_out_right"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep1_scene3_1798797222448.jpg",
+      "tag": "CẢNH 3 / 4 · HOÀNG HÔN SÂN THỂ THAO",
+      "subtitle": "Chiều buông xuống sân bóng rổ, tiếng hò reo vang vọng — chẳng ai chịu về trước khi tắt nắng.",
+      "duration": 6.5,
+      "motion": "zoom_in_left"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep1_scene4_1798797219673.jpg",
+      "tag": "CẢNH 4 / 4 · ĐÊM NHẠC HỘI CẦU HOA SEN",
+      "subtitle": "Đêm về bên Cầu Hoa Sen LED rực sáng, hàng trăm ánh đèn flash hòa chung một nhịp thanh xuân.",
+      "duration": 7.5,
+      "motion": "pan_up"
+    }
+  ]
+}
