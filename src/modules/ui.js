@@ -205,6 +205,34 @@ export function createUI(rootEl, handlers) {
     qaModalEl.classList.remove('open');
   });
 
+  const momoModalEl = rootEl.querySelector('#momo-modal');
+  const btnMomo = rootEl.querySelector('#btn-momo');
+  if (btnMomo && momoModalEl) {
+    btnMomo.addEventListener('click', () => {
+      qaModalEl.classList.remove('open');
+      momoModalEl.classList.toggle('open');
+    });
+    rootEl.querySelector('#momo-close').addEventListener('click', () => {
+      momoModalEl.classList.remove('open');
+    });
+    rootEl.querySelector('#momo-copy').addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText('0965733296');
+        showToast('✅ Đã copy số MoMo: 0965733296', 2200);
+      } catch {
+        const range = document.createRange();
+        const numEl = rootEl.querySelector('#momo-number');
+        if (numEl) {
+          range.selectNodeContents(numEl);
+          const sel = window.getSelection();
+          sel.removeAllRanges();
+          sel.addRange(range);
+        }
+        showToast('Hãy nhấn giữ để copy: 0965733296', 2600);
+      }
+    });
+  }
+
   return {
     setProgress,
     hideLoader,
