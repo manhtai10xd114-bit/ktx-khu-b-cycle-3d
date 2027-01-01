@@ -1,0 +1,41 @@
+{
+  "eyebrow": "TẬP 13 / 20 · SERIES AI ANIME",
+  "title": "Thư viện trung tâm & Crush bàn đối diện",
+  "subtitle": "Lên thư viện ôn thi chỉ là cái cớ — ánh mắt bàn đối diện mới là lý do chính.",
+  "badge": "TẬP 13/20 · 500 AE LÀNG ĐẠI HỌC",
+  "intro_sec": 2.0,
+  "outro_sec": 1.8,
+  "outro_eyebrow": "HẾT TẬP 13 / 20",
+  "outro_title": "Đón xem Tập 14!",
+  "outro_subtitle": "500 Anh Em Làng Đại Học · ĐHQG-HCM",
+  "scenes": [
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep1_scene2_1798797224084.jpg",
+      "tag": "CẢNH 1 / 4 · ĐƯỜNG ĐẾN THƯ VIỆN",
+      "subtitle": "Chiều nắng dịu, mang theo ba lô sách vở nhưng lòng cứ hồi hộp chẳng biết hôm nay có gặp người ấy.",
+      "duration": 4.2,
+      "motion": "zoom_in_left"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep05_exam_1798798106502.jpg",
+      "tag": "CẢNH 2 / 4 · GÓC BÀN YÊN TĨNH",
+      "subtitle": "Hai bên chăm chú ghi chép, thỉnh thoảng lại lén ngước nhìn qua hàng sách.",
+      "duration": 4.2,
+      "motion": "zoom_out_right"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep2_scene3_1798797759887.jpg",
+      "tag": "CẢNH 3 / 4 · LỜI HẸN TRÀ SỮA",
+      "subtitle": "Kết thúc buổi ôn bài bằng một câu rủ đi uống nước ngượng ngùng nhưng ngọt lịm.",
+      "duration": 4.2,
+      "motion": "zoom_in_left"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep06_hoda_1798798105005.jpg",
+      "tag": "CẢNH 4 / 4 · CHIỀU TÍM ĐÁNG NHỚ",
+      "subtitle": "Một kỷ niệm trong veo mà mỗi lần nhớ lại thời đại học ai cũng bất giác mỉm cười.",
+      "duration": 4.8,
+      "motion": "pan_up"
+    }
+  ]
+}

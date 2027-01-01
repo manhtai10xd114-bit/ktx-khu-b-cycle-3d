@@ -1,0 +1,41 @@
+{
+  "eyebrow": "TẬP 14 / 20 · SERIES AI ANIME",
+  "title": "Giặt đồ ngày mưa dở khóc dở cười",
+  "subtitle": "Phơi đồ đầy ban công trời xanh ngắt, vừa quay lưng là cơn giông kéo tới!",
+  "badge": "TẬP 14/20 · 500 AE LÀNG ĐẠI HỌC",
+  "intro_sec": 2.0,
+  "outro_sec": 1.8,
+  "outro_eyebrow": "HẾT TẬP 14 / 20",
+  "outro_title": "Đón xem Tập 15!",
+  "outro_subtitle": "500 Anh Em Làng Đại Học · ĐHQG-HCM",
+  "scenes": [
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep1_scene1_1798797223162.jpg",
+      "tag": "CẢNH 1 / 4 · BUỔI SÁNG NẮNG ĐẸP",
+      "subtitle": "Thấy trời trong vắt, cả phòng phấn khởi mang cả thau đồ ra ban công phơi kín dây.",
+      "duration": 4.2,
+      "motion": "zoom_in_left"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep03_rain_1798798101745.jpg",
+      "tag": "CẢNH 2 / 4 · CƠN MƯA BẤT NGỜ",
+      "subtitle": "Chưa đầy nửa tiếng sau, mây đen ập tới — cả phòng la hét chạy ra gom đồ thần tốc!",
+      "duration": 4.2,
+      "motion": "zoom_out_right"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep08_hallway_1798798104992.jpg",
+      "tag": "CẢNH 3 / 4 · CỨU VIỆN HÀNH LANG",
+      "subtitle": "Treo đồ kín hành lang bật quạt số 3 hết công suất, hy vọng sáng mai còn đồ sạch đi học.",
+      "duration": 4.2,
+      "motion": "zoom_in_left"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep2_scene3_1798797759887.jpg",
+      "tag": "CẢNH 4 / 4 · CƯỜI BỎ QUA HẾT",
+      "subtitle": "Cuối cùng vẫn phải ngồi chờ khô bằng một buổi trà đá tán gẫu xuyên chiều.",
+      "duration": 4.8,
+      "motion": "pan_up"
+    }
+  ]
+}

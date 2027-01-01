@@ -1,0 +1,41 @@
+{
+  "eyebrow": "TẬP 19 / 20 · SERIES AI ANIME",
+  "title": "Đêm Gala Tốt Nghiệp bên Cầu Hoa Sen",
+  "subtitle": "Giây phút tự hào khép lại bốn năm nỗ lực bằng ánh sáng rực rỡ nhất.",
+  "badge": "TẬP 19/20 · 500 AE LÀNG ĐẠI HỌC",
+  "intro_sec": 2.0,
+  "outro_sec": 1.8,
+  "outro_eyebrow": "HẾT TẬP 19 / 20",
+  "outro_title": "Đón xem Tập 20!",
+  "outro_subtitle": "500 Anh Em Làng Đại Học · ĐHQG-HCM",
+  "scenes": [
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep10_stage_1798798146486.jpg",
+      "tag": "CẢNH 1 / 4 · LỄ GALA TỰ HÀO",
+      "subtitle": "Ánh đèn sân khấu tỏa sáng, cả hội trường reo vang chúc mừng những tân cử nhân.",
+      "duration": 4.2,
+      "motion": "zoom_in_left"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep1_scene4_1798797219673.jpg",
+      "tag": "CẢNH 2 / 4 · BIỂU TƯỢNG THANH XUÂN",
+      "subtitle": "Cầu Hoa Sen LED rực rỡ in bóng xuống mặt hồ trong đêm tri ân thầy cô và bạn bè.",
+      "duration": 4.2,
+      "motion": "zoom_out_right"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep1_scene4_1798797219673.jpg",
+      "tag": "CẢNH 3 / 4 · ẢNH CHỤP 500 ANH EM",
+      "subtitle": "Cả đại gia đình Làng Đại học quây quần bên nhau trong khung hình đẹp nhất tuổi trẻ.",
+      "duration": 4.2,
+      "motion": "zoom_in_left"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep10_stage_1798798146486.jpg",
+      "tag": "CẢNH 4 / 4 · BẦU TRỜI RỰC SÁNG",
+      "subtitle": "Những tràng pháo giấy bay cao, khép lại hành trình sinh viên thật trọn vẹn và rực rỡ.",
+      "duration": 4.8,
+      "motion": "pan_up"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "eyebrow": "TẬP 16 / 20 · SERIES AI ANIME",
+  "title": "Lễ hội ẩm thực & Chợ đêm sinh viên",
+  "subtitle": "Khi 500 anh em biến sân KTX thành khu chợ đêm rực rỡ ánh đèn và tiếng rao vui.",
+  "badge": "TẬP 16/20 · 500 AE LÀNG ĐẠI HỌC",
+  "intro_sec": 2.0,
+  "outro_sec": 1.8,
+  "outro_eyebrow": "HẾT TẬP 16 / 20",
+  "outro_title": "Đón xem Tập 17!",
+  "outro_subtitle": "500 Anh Em Làng Đại Học · ĐHQG-HCM",
+  "scenes": [
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep2_scene1_1798797758526.jpg",
+      "tag": "CẢNH 1 / 4 · PHỐ CHỢ LÊN ĐÈN",
+      "subtitle": "Hàng chục gian hàng sinh viên trang trí đèn lồng rực rỡ, mùi đồ nướng thơm ngào ngạt.",
+      "duration": 4.2,
+      "motion": "zoom_in_left"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep2_scene1_1798797758526.jpg",
+      "tag": "CẢNH 2 / 4 · MÓN NGON BẤT TẬN",
+      "subtitle": "Từ bánh tráng trộn, xiên que đến trà trái cây — món nào cũng do chính tay sinh viên làm.",
+      "duration": 4.2,
+      "motion": "zoom_out_right"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep10_stage_1798798146486.jpg",
+      "tag": "CẢNH 3 / 4 · SÂN KHẤU KHUẤY ĐỘNG",
+      "subtitle": "Âm nhạc sôi động kéo hàng trăm bạn trẻ cùng nhảy múa ngay giữa trung tâm lễ hội.",
+      "duration": 4.2,
+      "motion": "zoom_in_left"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep1_scene4_1798797219673.jpg",
+      "tag": "CẢNH 4 / 4 · ĐÈN ĐÊM BÊN HỒ",
+      "subtitle": "Kết thúc đêm hội bằng khoảnh khắc dạo bộ yên bình bên ánh đèn Cầu Hoa Sen lung linh.",
+      "duration": 4.8,
+      "motion": "pan_up"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "eyebrow": "TẬP 4 / 20 · SERIES AI ANIME",
+  "title": "Sáng thứ Hai chạy xe buýt tuyến 8 & 19",
+  "subtitle": "Báo thức kêu 5 lần vẫn trễ giờ — cuộc đua sinh tồn mỗi sáng thứ Hai ở Làng Đại học.",
+  "badge": "TẬP 4/20 · 500 AE LÀNG ĐẠI HỌC",
+  "intro_sec": 2.0,
+  "outro_sec": 1.8,
+  "outro_eyebrow": "HẾT TẬP 4 / 20",
+  "outro_title": "Đón xem Tập 5!",
+  "outro_subtitle": "500 Anh Em Làng Đại Học · ĐHQG-HCM",
+  "scenes": [
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep1_scene1_1798797223162.jpg",
+      "tag": "CẢNH 1 / 4 · 6H30 SÁNG THỨ HAI",
+      "subtitle": "Chuông báo thức reo vang, ngoài cổng KTX nắng đã lên từ lúc nào mà cả phòng mới bật dậy.",
+      "duration": 4.2,
+      "motion": "zoom_in_left"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep04_bus_1798798102055.jpg",
+      "tag": "CẢNH 2 / 4 · ĐUA RA TRẠM XE BUÝT",
+      "subtitle": "Một tay kẹp bánh mì, một tay cầm ống vẽ — 500 anh em chạy thục mạng theo chiếc buýt xanh.",
+      "duration": 4.2,
+      "motion": "zoom_out_right"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep1_scene2_1798797224084.jpg",
+      "tag": "CẢNH 3 / 4 · ĐẠI LỘ GIỜ CAO ĐIỂM",
+      "subtitle": "Đường Làng Đại học đông nghịt sinh viên, tiếng chuông xe đạp hòa cùng tiếng gọi nhau rộn rã.",
+      "duration": 4.2,
+      "motion": "zoom_in_left"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep2_scene2_1798797759410.jpg",
+      "tag": "CẢNH 4 / 4 · BỮA SÁNG HỤT HƠI",
+      "subtitle": "Kịp điểm danh tiết một xong là cả hội kéo ngay xuống căn tin ăn bù một bữa no nê.",
+      "duration": 4.8,
+      "motion": "pan_up"
+    }
+  ]
+}

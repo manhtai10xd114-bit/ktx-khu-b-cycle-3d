@@ -1,0 +1,41 @@
+{
+  "eyebrow": "TẬP 12 / 20 · SERIES AI ANIME",
+  "title": "Ngày hội đạp xe vòng quanh Làng ĐH",
+  "subtitle": "Một buổi sáng tràn đầy năng lượng cùng 500 anh em chinh phục từng con đường xanh.",
+  "badge": "TẬP 12/20 · 500 AE LÀNG ĐẠI HỌC",
+  "intro_sec": 2.0,
+  "outro_sec": 1.8,
+  "outro_eyebrow": "HẾT TẬP 12 / 20",
+  "outro_title": "Đón xem Tập 13!",
+  "outro_subtitle": "500 Anh Em Làng Đại Học · ĐHQG-HCM",
+  "scenes": [
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep1_scene1_1798797223162.jpg",
+      "tag": "CẢNH 1 / 4 · XUẤT PHÁT SÁNG SỚM",
+      "subtitle": "Nắng vừa lên khỏi ngọn phượng vĩ, hàng dài xe đạp đã tập trung trước cổng chính KTX Khu B.",
+      "duration": 4.2,
+      "motion": "zoom_in_left"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep1_scene2_1798797224084.jpg",
+      "tag": "CẢNH 2 / 4 · ĐOÀN XE RỘN RÀNG",
+      "subtitle": "Bánh xe lăn đều dưới hàng cờ đỏ sao vàng, ai đi ngang cũng ngoái nhìn vẫy tay chào.",
+      "duration": 4.2,
+      "motion": "zoom_out_right"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep06_hoda_1798798105005.jpg",
+      "tag": "CẢNH 3 / 4 · DỪNG CHÂN BÊN HỒ",
+      "subtitle": "Ghế nghỉ giữa chặng ngay bên mặt nước xanh mát, hít thở gió trời trong lành nhất thành phố.",
+      "duration": 4.2,
+      "motion": "zoom_in_left"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep1_scene3_1798797222448.jpg",
+      "tag": "CẢNH 4 / 4 · VỀ ĐÍCH HOÀNG HÔN",
+      "subtitle": "Ánh chiều buông xuống khi cả đoàn về đích, mệt nhoài nhưng lòng đầy ắp niềm vui.",
+      "duration": 4.8,
+      "motion": "pan_up"
+    }
+  ]
+}

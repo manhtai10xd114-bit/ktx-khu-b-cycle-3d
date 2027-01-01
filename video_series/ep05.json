@@ -1,0 +1,41 @@
+{
+  "eyebrow": "TẬP 5 / 20 · SERIES AI ANIME",
+  "title": "Mùa thi & Deadline 3h sáng",
+  "subtitle": "Ánh đèn bàn không bao giờ tắt trong những đêm cả phòng thức trắng cứu bài nhóm.",
+  "badge": "TẬP 5/20 · 500 AE LÀNG ĐẠI HỌC",
+  "intro_sec": 2.0,
+  "outro_sec": 1.8,
+  "outro_eyebrow": "HẾT TẬP 5 / 20",
+  "outro_title": "Đón xem Tập 6!",
+  "outro_subtitle": "500 Anh Em Làng Đại Học · ĐHQG-HCM",
+  "scenes": [
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep05_exam_1798798106502.jpg",
+      "tag": "CẢNH 1 / 4 · 3 GIỜ SÁNG Ở PHÒNG KTX",
+      "subtitle": "Trên bàn chất đầy laptop, sách giáo trình, ly cà phê sữa đá và những ly mì bốc khói.",
+      "duration": 4.2,
+      "motion": "zoom_in_left"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep08_hallway_1798798104992.jpg",
+      "tag": "CẢNH 2 / 4 · GIẢI LAO HÀNH LANG",
+      "subtitle": "Cả phòng mỏi lưng ra hành lang vươn vai, đụng ngay ông bạn đang đi nấu mì thêm.",
+      "duration": 4.2,
+      "motion": "zoom_out_right"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep05_exam_1798798106502.jpg",
+      "tag": "CẢNH 3 / 4 · CHẠY NƯỚC RÚT CUỐI CÙNG",
+      "subtitle": "Còn đúng 15 phút nữa hết hạn nộp bài — cả nhóm gõ phím như bay để cùng nhau qua môn.",
+      "duration": 4.2,
+      "motion": "zoom_in_left"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep1_scene1_1798797223162.jpg",
+      "tag": "CẢNH 4 / 4 · BÌNH MINH SAU ĐÊM THI",
+      "subtitle": "Bước ra khỏi cổng KTX trong nắng sớm, nhẹ nhõm mỉm cười vì mùa thi rồi cũng qua.",
+      "duration": 4.8,
+      "motion": "pan_up"
+    }
+  ]
+}

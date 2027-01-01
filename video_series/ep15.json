@@ -1,0 +1,41 @@
+{
+  "eyebrow": "TẬP 15 / 20 · SERIES AI ANIME",
+  "title": "Học kỳ quân sự: Kỷ niệm không quên",
+  "subtitle": "Một tháng sống cùng kỷ luật, tiếng còi sớm và tình đồng đội gắn kết mãi về sau.",
+  "badge": "TẬP 15/20 · 500 AE LÀNG ĐẠI HỌC",
+  "intro_sec": 2.0,
+  "outro_sec": 1.8,
+  "outro_eyebrow": "HẾT TẬP 15 / 20",
+  "outro_title": "Đón xem Tập 16!",
+  "outro_subtitle": "500 Anh Em Làng Đại Học · ĐHQG-HCM",
+  "scenes": [
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep1_scene1_1798797223162.jpg",
+      "tag": "CẢNH 1 / 4 · 5H SÁNG DƯỚI SÂN CỜ",
+      "subtitle": "Tiếng còi tập trung vang lên giữa sương sớm, cả đại đội ngay ngắn chào buổi sáng mới.",
+      "duration": 4.2,
+      "motion": "zoom_in_left"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep1_scene2_1798797224084.jpg",
+      "tag": "CẢNH 2 / 4 · HÀNH QUÂN ĐỀU BƯỚC",
+      "subtitle": "Những bước chân đồng đều dưới hàng cây xanh, nắng gió làm làn da rám nắng đầy tự hào.",
+      "duration": 4.2,
+      "motion": "zoom_out_right"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep2_scene2_1798797759410.jpg",
+      "tag": "CẢNH 3 / 4 · CƠM KHAY TẬP THỂ",
+      "subtitle": "Bữa cơm giản dị mà ngon lạ thường khi ăn cùng cả trăm người bạn mới quen.",
+      "duration": 4.2,
+      "motion": "zoom_in_left"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep10_stage_1798798146486.jpg",
+      "tag": "CẢNH 4 / 4 · ĐÊM LỬA TRẠI CHIA TAY",
+      "subtitle": "Tiếng hát vang trời đêm cuối khóa — ai cũng hứa sẽ còn gặp lại nhau suốt bốn năm.",
+      "duration": 4.8,
+      "motion": "pan_up"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "eyebrow": "TẬP 20 / 20 · SERIES AI ANIME",
+  "title": "Hẹn ngày trở lại Làng Đại học (Tập cuối)",
+  "subtitle": "Thanh xuân không kết thúc — nó chỉ chuyển sang chương mới dưới hàng phượng vĩ quen.",
+  "badge": "TẬP 20/20 · 500 AE LÀNG ĐẠI HỌC",
+  "intro_sec": 2.0,
+  "outro_sec": 1.8,
+  "outro_eyebrow": "HẾT MÙA 1 · 20/20 TẬP",
+  "outro_title": "Hẹn gặp lại Mùa 2!",
+  "outro_subtitle": "500 Anh Em Làng Đại Học · ĐHQG-HCM",
+  "scenes": [
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep1_scene1_1798797223162.jpg",
+      "tag": "CẢNH 1 / 4 · SÁNG RỜI KTX KHU B",
+      "subtitle": "Tay kéo vali bước qua cổng chính, ngoái đầu nhìn lại nơi đã giữ trọn bốn năm thanh xuân.",
+      "duration": 4.2,
+      "motion": "zoom_in_left"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep1_scene2_1798797224084.jpg",
+      "tag": "CẢNH 2 / 4 · THẾ HỆ MỚI TIẾP BƯỚC",
+      "subtitle": "Những gương mặt tân sinh viên rạng rỡ lại nối tiếp nhau đạp xe dưới hàng cờ đỏ sao vàng.",
+      "duration": 4.2,
+      "motion": "zoom_out_right"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep06_hoda_1798798105005.jpg",
+      "tag": "CẢNH 3 / 4 · KÝ ỨC CÒN MÃI",
+      "subtitle": "Gió Hồ Đá vẫn thổi, nắng Thủ Đức vẫn vàng, và tình bạn 500 anh em chẳng bao giờ phai.",
+      "duration": 4.2,
+      "motion": "zoom_in_left"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep1_scene4_1798797219673.jpg",
+      "tag": "CẢNH 4 / 4 · HẸN NGÀY TRỞ LẠI!",
+      "subtitle": "Cảm ơn Làng Đại học ĐHQG-HCM — Hẹn gặp lại nhau ở Mùa 2 của 500 Anh Em!",
+      "duration": 4.8,
+      "motion": "pan_up"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "eyebrow": "TẬP 7 / 20 · SERIES AI ANIME",
+  "title": "Cúp bóng đá liên tòa BA–BE",
+  "subtitle": "Chín mươi phút nghẹt thở trên sân cỏ nhân tạo giữa sự cổ vũ cuồng nhiệt của cả khu.",
+  "badge": "TẬP 7/20 · 500 AE LÀNG ĐẠI HỌC",
+  "intro_sec": 2.0,
+  "outro_sec": 1.8,
+  "outro_eyebrow": "HẾT TẬP 7 / 20",
+  "outro_title": "Đón xem Tập 8!",
+  "outro_subtitle": "500 Anh Em Làng Đại Học · ĐHQG-HCM",
+  "scenes": [
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep1_scene3_1798797222448.jpg",
+      "tag": "CẢNH 1 / 4 · KHÁN ĐÀI RỰC LỬA",
+      "subtitle": "Chiều chủ nhật, sân thể thao trung tâm chật kín sinh viên các tòa BA đến BE mang cờ cổ vũ.",
+      "duration": 4.2,
+      "motion": "zoom_in_left"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep07_football_1798798116952.jpg",
+      "tag": "CẢNH 2 / 4 · CÚ VÔ-LÊ PHÚT 89",
+      "subtitle": "Đường chuyền bổng hoàn hảo — tiền đạo áo đỏ bật cao tung cú sút sấm sét vào góc lưới.",
+      "duration": 4.2,
+      "motion": "zoom_out_right"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep07_football_1798798116952.jpg",
+      "tag": "CẢNH 3 / 4 · VỠ ÒA CHIẾN THẮNG",
+      "subtitle": "Cả khán đài bật dậy hò reo vang dội, không khí nóng hơn cả nắng chiều Thủ Đức.",
+      "duration": 4.2,
+      "motion": "zoom_in_left"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep2_scene2_1798797759410.jpg",
+      "tag": "CẢNH 4 / 4 · LIÊN HOAN SAU TRẬN",
+      "subtitle": "Thắng hay thua đều kéo nhau đi ăn mừng một bữa no căng — đó mới là tinh thần KTX!",
+      "duration": 4.8,
+      "motion": "pan_up"
+    }
+  ]
+}

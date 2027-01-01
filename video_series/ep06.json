@@ -1,0 +1,41 @@
+{
+  "eyebrow": "TẬP 6 / 20 · SERIES AI ANIME",
+  "title": "Hồ Đá chiều hoàng hôn",
+  "subtitle": "Nơi thanh xuân Làng Đại học dừng lại vài nhịp giữa gió mát, tiếng đàn và trời tím.",
+  "badge": "TẬP 6/20 · 500 AE LÀNG ĐẠI HỌC",
+  "intro_sec": 2.0,
+  "outro_sec": 1.8,
+  "outro_eyebrow": "HẾT TẬP 6 / 20",
+  "outro_title": "Đón xem Tập 7!",
+  "outro_subtitle": "500 Anh Em Làng Đại Học · ĐHQG-HCM",
+  "scenes": [
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep1_scene2_1798797224084.jpg",
+      "tag": "CẢNH 1 / 4 · CHIỀU RỦ NHAU ĐI DẠO",
+      "subtitle": "Tan học sớm một buổi chiều đẹp trời, cả nhóm đạp xe rời KTX hướng về Hồ Đá lộng gió.",
+      "duration": 4.2,
+      "motion": "zoom_in_left"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep06_hoda_1798798105005.jpg",
+      "tag": "CẢNH 2 / 4 · BỜ HỒ RỰC NẮNG",
+      "subtitle": "Ánh hoàng hôn nhuộm vàng mặt nước xanh thẳm, tiếng đàn guitar mộc vang lên nhẹ nhàng.",
+      "duration": 4.2,
+      "motion": "zoom_out_right"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep06_hoda_1798798105005.jpg",
+      "tag": "CẢNH 3 / 4 · BÀI HÁT THANH XUÂN",
+      "subtitle": "Chẳng cần sân khấu lớn, chỉ cần vài người bạn thân ngồi cạnh nhau hát hết những câu quen thuộc.",
+      "duration": 4.2,
+      "motion": "zoom_in_left"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep2_scene4_1798797762984.jpg",
+      "tag": "CẢNH 4 / 4 · ĐƯỜNG VỀ DƯỚI ÁNH TRĂNG",
+      "subtitle": "Trời tắt nắng, cả hội thong thả đi bộ về dãy KTX sáng đèn giữa bầu trời đầy sao.",
+      "duration": 4.8,
+      "motion": "pan_up"
+    }
+  ]
+}

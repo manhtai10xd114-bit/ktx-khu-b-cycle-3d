@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Series 500 Anh Em Làng Đại Học — Trọn Bộ 20 Tập AI Anime</title>
+  <style>
+    :root {
+      --bg: #070b14;
+      --card: #111827;
+      --border: #243247;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #f97316;
+      --pink: #ec4899;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: linear-gradient(170deg, #060a13 0%, #0f172a 55%, #070b14 100%);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 20px 14px 60px;
+    }
+    .wrap { max-width: 1080px; margin: 0 auto; }
+    header {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 12px; margin-bottom: 18px; padding-bottom: 14px; border-bottom: 1px solid var(--border);
+    }
+    h1 { font-size: clamp(20px, 3vw, 28px); font-weight: 800; }
+    .sub { font-size: 13px; color: var(--muted); margin-top: 3px; }
+    .hdr-btns { display: flex; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      text-decoration: none; border: 1px solid var(--border); background: #1e293b; color: #fff;
+      font-size: 12.5px; font-weight: 600; padding: 8px 13px; border-radius: 999px; cursor: pointer;
+    }
+    .btn.momo { background: rgba(236,72,153,0.22); border-color: rgba(244,114,182,0.55); color: #fce7f3; }
+
+    .player-card {
+      background: #020617; border: 1px solid var(--border); border-radius: 16px;
+      overflow: hidden; margin-bottom: 22px; box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+    }
+    video { width: 100%; display: block; aspect-ratio: 16 / 9; background: #000; }
+    .now-playing {
+      padding: 14px 16px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 10px; background: var(--card);
+    }
+    .np-title { font-size: 16px; font-weight: 700; }
+    .np-sub { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+    .np-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+    .btn-dl { background: linear-gradient(135deg, #f97316, #ea580c); border-color: #fb923c; }
+
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px;
+    }
+    .ep-card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 14px; cursor: pointer; transition: transform 0.12s, border-color 0.15s, background 0.15s;
+      display: flex; flex-direction: column; gap: 6px;
+    }
+    .ep-card:hover { transform: translateY(-2px); border-color: #475569; }
+    .ep-card.active { border-color: var(--accent); background: #1e293b; }
+    .ep-num { font-size: 11px; font-weight: 800; letter-spacing: 0.08em; color: var(--accent); text-transform: uppercase; }
+    .ep-title { font-size: 14px; font-weight: 700; line-height: 1.35; }
+    .ep-desc { font-size: 12px; color: var(--muted); line-height: 1.4; flex: 1; }
+    .ep-foot { display: flex; justify-content: space-between; align-items: center; margin-top: 4px; font-size: 11.5px; color: #38bdf8; }
+    .ep-foot a { color: #cbd5e1; text-decoration: none; }
+    .ep-foot a:hover { text-decoration: underline; }
+    .note { margin-top: 22px; font-size: 12px; color: var(--muted); text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>🎬 500 Anh Em Làng Đại Học — Trọn Bộ 20 Tập</h1>
+        <div class="sub">Series phim ngắn AI Anime về KTX Khu B &amp; ĐHQG-HCM (1280×720 H.264 + AAC)</div>
+      </div>
+      <div class="hdr-btns">
+        <a class="btn" href="./index.html">🚴 Chơi bản 3D</a>
+        <button class="btn momo" id="btn-momo">💗 Ủng hộ MoMo: 0965733296</button>
+      </div>
+    </header>
+
+    <div class="player-card">
+      <video id="player" controls playsinline preload="metadata" src="./500_AE_LangDaiHoc_Tap01.mp4"></video>
+      <div class="now-playing">
+        <div>
+          <div class="np-title" id="np-title">Tập 01 — Bình minh KTX Khu B</div>
+          <div class="np-sub" id="np-sub">Cổng chính nắng sớm → Đại lộ 500 anh em → Sân bóng hoàng hôn → Đêm nhạc Cầu Hoa Sen LED.</div>
+        </div>
+        <div class="np-actions">
+          <button class="btn" id="btn-prev">⬅ Tập trước</button>
+          <button class="btn" id="btn-next">Tập tiếp ➡</button>
+          <a class="btn btn-dl" id="btn-dl" download href="./500_AE_LangDaiHoc_Tap01.mp4">⬇ Tải MP4</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid" id="grid"></div>
+    <div class="note">Mẹo: Bấm vào từng thẻ tập để phát ngay hoặc nhấn “⬇ Tải MP4” để đăng lên TikTok / Facebook Reels / YouTube Shorts.</div>
+  </div>
+
+<script>
+const EPS = [
+  [1, "Bình minh KTX Khu B", "Cổng chính nắng sớm → Đại lộ 500 anh em → Sân bóng hoàng hôn → Cầu Hoa Sen LED."],
+  [2, "Khu ăn uống Làng Đại học", "Phố ăn vặt lên đèn → Quán cơm sinh viên → Trà đá đêm khuya → Đường về KTX."],
+  [3, "Cơn mưa Sài Gòn & Biển nước KTX", "Mây đen kéo đến → Áo mưa lội nước cười nắc nẻ → Trú mưa → Nắng lên."],
+  [4, "Sáng thứ Hai chạy xe buýt tuyến 8 & 19", "Trễ giờ 6h30 → Đua ra trạm buýt xanh → Đại lộ cao điểm → Kịp điểm danh."],
+  [5, "Mùa thi & Deadline 3h sáng", "Đèn bàn, cà phê sữa đá, mì ly → Cả phòng thức trắng cứu bài nhóm."],
+  [6, "Hồ Đá chiều hoàng hôn", "Đạp xe ra bờ hồ → Đàn guitar mộc & bầu trời tím buông xuống."],
+  [7, "Cúp bóng đá liên tòa BA–BE", "Khán đài chật kín → Cú vô-lê phút 89 → Vỡ òa chiến thắng."],
+  [8, "Bí mật hành lang KTX lúc nửa đêm", "Cả đám cầm chổi điều tra bóng lạ… hóa ra đứa bạn bê tô mì gói!"],
+  [9, "Phòng KTX 8 người: Chuyện nhỏ hóa to", "Chia tiền điện nước → Cơm chung ấm cúng → Ngôi nhà thứ hai."],
+  [10, "Đêm hội văn nghệ Sân Khấu Đa Năng", "Ánh đèn concert bùng nổ → Nghìn đèn flash → Cầu Hoa Sen lung linh."],
+  [11, "Tuần cuối tháng còn đúng 50k", "Gom tiền lẻ sống sót 3 ngày → Đợi tin nhắn ba mẹ chuyển khoản."],
+  [12, "Ngày hội đạp xe vòng quanh Làng ĐH", "Xuất phát cổng chính → Hàng cờ đỏ sao vàng → Dừng chân Hồ Đá."],
+  [13, "Thư viện trung tâm & Crush bàn đối diện", "Ôn thi chỉ là cái cớ → Ánh mắt chạm nhau → Lời hẹn trà sữa."],
+  [14, "Giặt đồ ngày mưa dở khóc dở cười", "Phơi kín ban công → Mưa bất ngờ → Gom đồ thần tốc & hong quạt."],
+  [15, "Học kỳ quân sự: Kỷ niệm không quên", "5h sáng dưới sân cờ → Cơm khay tập thể → Đêm lửa trại chia tay."],
+  [16, "Lễ hội ẩm thực & Chợ đêm sinh viên", "Gian hàng đèn lồng rực rỡ → Sân khấu sôi động → Hồ đêm yên bình."],
+  [17, "Cúp điện toàn khu & Đêm đàn ca", "Tắt phụt điện → Bật flash xuống sân → Đêm nhạc guitar dưới sao."],
+  [18, "Đêm trước ngày chia tay năm cuối", "Dọn tủ đồ cũ → Chuyến xe đạp cuối → Lời hẹn gặp lại."],
+  [19, "Đêm Gala Tốt Nghiệp bên Cầu Hoa Sen", "Sân khấu tự hào → Ảnh tập thể 500 anh em → Pháo giấy rực rỡ."],
+  [20, "Hẹn ngày trở lại Làng Đại học (Tập cuối)", "Kéo vali rời cổng chính → Thế hệ mới tiếp bước → Hẹn Mùa 2!"]
+];
+
+const pad = (n) => String(n).padStart(2, '0');
+const player = document.getElementById('player');
+const npTitle = document.getElementById('np-title');
+const npSub = document.getElementById('np-sub');
+const btnDl = document.getElementById('btn-dl');
+const grid = document.getElementById('grid');
+
+let cur = 1;
+function loadEp(num, autoplay = true) {
+  cur = ((num - 1 + EPS.length) % EPS.length) + 1;
+  const [, title, desc] = EPS[cur - 1];
+  const file = `./500_AE_LangDaiHoc_Tap${pad(cur)}.mp4`;
+  player.src = file;
+  btnDl.href = file;
+  npTitle.textContent = `Tập ${pad(cur)} — ${title}`;
+  npSub.textContent = desc;
+  document.querySelectorAll('.ep-card').forEach((el, i) => el.classList.toggle('active', i === cur - 1));
+  if (autoplay) player.play().catch(() => {});
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+grid.innerHTML = EPS.map(([n, t, d]) => {
+  const f = `./500_AE_LangDaiHoc_Tap${pad(n)}.mp4`;
+  return `<div class="ep-card ${n === 1 ? 'active' : ''}" data-ep="${n}">
+    <div class="ep-num">TẬP ${pad(n)} / 20</div>
+    <div class="ep-title">${t}</div>
+    <div class="ep-desc">${d}</div>
+    <div class="ep-foot"><span>▶ Phát ngay</span><a href="${f}" download onclick="event.stopPropagation()">⬇ MP4</a></div>
+  </div>`;
+}).join('');
+
+grid.addEventListener('click', (e) => {
+  const card = e.target.closest('.ep-card');
+  if (card) loadEp(Number(card.dataset.ep), true);
+});
+document.getElementById('btn-prev').addEventListener('click', () => loadEp(cur - 1, true));
+document.getElementById('btn-next').addEventListener('click', () => loadEp(cur + 1, true));
+player.addEventListener('ended', () => { if (cur < 20) loadEp(cur + 1, true); });
+document.getElementById('btn-momo').addEventListener('click', async () => {
+  try { await navigator.clipboard.writeText('0965733296'); alert('Đã copy số MoMo: 0965733296 — cảm ơn bạn!'); }
+  catch { alert('Số MoMo ủng hộ: 0965733296'); }
+});
+</script>
+</body>
+</html>

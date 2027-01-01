@@ -1,0 +1,41 @@
+{
+  "eyebrow": "TẬP 11 / 20 · SERIES AI ANIME",
+  "title": "Tuần cuối tháng còn đúng 50k",
+  "subtitle": "Cuộc chiến sinh tồn huyền thoại của mọi sinh viên trước ngày ba mẹ chuyển khoản.",
+  "badge": "TẬP 11/20 · 500 AE LÀNG ĐẠI HỌC",
+  "intro_sec": 2.0,
+  "outro_sec": 1.8,
+  "outro_eyebrow": "HẾT TẬP 11 / 20",
+  "outro_title": "Đón xem Tập 12!",
+  "outro_subtitle": "500 Anh Em Làng Đại Học · ĐHQG-HCM",
+  "scenes": [
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep05_exam_1798798106502.jpg",
+      "tag": "CẢNH 1 / 4 · KIỂM TRA TÀI SẢN",
+      "subtitle": "Cả phòng gom hết tiền lẻ trên bàn, tính đi tính lại vẫn chỉ đủ sống thêm ba ngày nữa.",
+      "duration": 4.2,
+      "motion": "zoom_in_left"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep2_scene3_1798797759887.jpg",
+      "tag": "CẢNH 2 / 4 · BỮA TỐI TIẾT KIỆM",
+      "subtitle": "Chia nhau tô mì nóng và ly trà đá vỉa hè, thế mà vẫn cười tươi như đi tiệc nhà hàng.",
+      "duration": 4.2,
+      "motion": "zoom_out_right"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep2_scene1_1798797758526.jpg",
+      "tag": "CẢNH 3 / 4 · ĐI DẠO XEM CHO ĐỠ THÈM",
+      "subtitle": "Đi ngang phố ăn vặt hít hà mùi xiên nướng, tự hứa đầu tháng sẽ quay lại trả thù!",
+      "duration": 4.2,
+      "motion": "zoom_in_left"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep2_scene2_1798797759410.jpg",
+      "tag": "CẢNH 4 / 4 · TIN NHẮN CỨU MẠNG",
+      "subtitle": "Ting ting! Tiền trợ cấp về rồi — cả hội kéo thẳng ra quán cơm làm một bàn đầy ắp!",
+      "duration": 4.8,
+      "motion": "pan_up"
+    }
+  ]
+}

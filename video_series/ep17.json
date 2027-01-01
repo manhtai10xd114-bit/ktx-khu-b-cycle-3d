@@ -1,0 +1,41 @@
+{
+  "eyebrow": "TẬP 17 / 20 · SERIES AI ANIME",
+  "title": "Cúp điện toàn khu & Đêm đàn ca giữa sân",
+  "subtitle": "Mất điện đột ngột lại hóa ra một trong những đêm vui và đáng nhớ nhất KTX.",
+  "badge": "TẬP 17/20 · 500 AE LÀNG ĐẠI HỌC",
+  "intro_sec": 2.0,
+  "outro_sec": 1.8,
+  "outro_eyebrow": "HẾT TẬP 17 / 20",
+  "outro_title": "Đón xem Tập 18!",
+  "outro_subtitle": "500 Anh Em Làng Đại Học · ĐHQG-HCM",
+  "scenes": [
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep08_hallway_1798798104992.jpg",
+      "tag": "CẢNH 1 / 4 · BỖNG DƯNG TẮT PHỤT",
+      "subtitle": "Cả tòa nhà đang ồn ào bỗng tối om một giây rồi vỡ òa tiếng hò reo đồng thanh!",
+      "duration": 4.2,
+      "motion": "zoom_in_left"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep1_scene4_1798797219673.jpg",
+      "tag": "CẢNH 2 / 4 · BẬT FLASH XUỐNG SÂN",
+      "subtitle": "Mọi người rủ nhau mang ghế, bật đèn pin điện thoại kéo xuống sân hóng gió trời.",
+      "duration": 4.2,
+      "motion": "zoom_out_right"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep06_hoda_1798798105005.jpg",
+      "tag": "CẢNH 3 / 4 · ĐÊM ĐÀN CA MỘC",
+      "subtitle": "Một cây đàn guitar giữa vòng tròn bạn bè — hát vang những bài ca thanh xuân bất hủ.",
+      "duration": 4.2,
+      "motion": "zoom_in_left"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep2_scene4_1798797762984.jpg",
+      "tag": "CẢNH 4 / 4 · ĐIỆN SÁNG TRỞ LẠI",
+      "subtitle": "Bóng đèn bật sáng đúng lúc bài hát kết thúc, tiếng vỗ tay vang vọng khắp Làng Đại học.",
+      "duration": 4.8,
+      "motion": "pan_up"
+    }
+  ]
+}

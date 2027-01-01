@@ -1,0 +1,41 @@
+{
+  "eyebrow": "TẬP 8 / 20 · SERIES AI ANIME",
+  "title": "Bí mật hành lang KTX lúc nửa đêm",
+  "subtitle": "Câu chuyện cười ra nước mắt khi 500 anh em tưởng gặp bóng lạ lúc 12h đêm.",
+  "badge": "TẬP 8/20 · 500 AE LÀNG ĐẠI HỌC",
+  "intro_sec": 2.0,
+  "outro_sec": 1.8,
+  "outro_eyebrow": "HẾT TẬP 8 / 20",
+  "outro_title": "Đón xem Tập 9!",
+  "outro_subtitle": "500 Anh Em Làng Đại Học · ĐHQG-HCM",
+  "scenes": [
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep2_scene4_1798797762984.jpg",
+      "tag": "CẢNH 1 / 4 · 12 GIỜ ĐÊM TĨNH LẶNG",
+      "subtitle": "Đèn sân KTX đã dịu bớt, cả dãy nhà chìm vào không khí yên ắng hiếm hoi.",
+      "duration": 4.2,
+      "motion": "zoom_in_left"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep08_hallway_1798798104992.jpg",
+      "tag": "CẢNH 2 / 4 · BIỆT ĐỘI CÂY CHỔI",
+      "subtitle": "Nghe tiếng bước chân là lạ ngoài hành lang, cả đám cầm chổi và mũ bảo hiểm rón rén đi xem.",
+      "duration": 4.2,
+      "motion": "zoom_out_right"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep08_hallway_1798798104992.jpg",
+      "tag": "CẢNH 3 / 4 · SỰ THẬT NGÃ NGỬA",
+      "subtitle": "Rọi đèn pin lên… hóa ra chỉ là thằng bạn cùng tầng ngái ngủ bê tô mì gói đi ngang!",
+      "duration": 4.2,
+      "motion": "zoom_in_left"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep2_scene3_1798797759887.jpg",
+      "tag": "CẢNH 4 / 4 · CHUYỆN CƯỜI BẤT TẬN",
+      "subtitle": "Từ đêm đó trở đi, câu chuyện 'ma mì gói' thành huyền thoại được kể lại suốt bốn năm đại học.",
+      "duration": 4.8,
+      "motion": "pan_up"
+    }
+  ]
+}

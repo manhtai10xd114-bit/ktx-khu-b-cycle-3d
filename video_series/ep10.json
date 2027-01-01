@@ -1,0 +1,41 @@
+{
+  "eyebrow": "TẬP 10 / 20 · SERIES AI ANIME",
+  "title": "Đêm hội văn nghệ Sân Khấu Đa Năng",
+  "subtitle": "Khi hàng nghìn ánh đèn flash hòa chung một nhịp nhạc giữa lòng KTX Khu B.",
+  "badge": "TẬP 10/20 · 500 AE LÀNG ĐẠI HỌC",
+  "intro_sec": 2.0,
+  "outro_sec": 1.8,
+  "outro_eyebrow": "HẾT TẬP 10 / 20",
+  "outro_title": "Đón xem Tập 11!",
+  "outro_subtitle": "500 Anh Em Làng Đại Học · ĐHQG-HCM",
+  "scenes": [
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep10_stage_1798798146486.jpg",
+      "tag": "CẢNH 1 / 4 · ÁNH ĐÈN SÂN KHẤU BẬT SÁNG",
+      "subtitle": "Đêm đại nhạc hội sinh viên mở màn bùng nổ giữa tiếng reo hò vang cả khu ký túc xá.",
+      "duration": 4.2,
+      "motion": "zoom_in_left"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep10_stage_1798798146486.jpg",
+      "tag": "CẢNH 2 / 4 · CẢ BIỂN ÁNH ĐÈN FLASH",
+      "subtitle": "Giai điệu quen thuộc vang lên, hàng nghìn cánh tay giơ cao điện thoại lấp lánh như bầu trời sao.",
+      "duration": 4.2,
+      "motion": "zoom_out_right"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep1_scene4_1798797219673.jpg",
+      "tag": "CẢNH 3 / 4 · LUNG LINH CẦU HOA SEN",
+      "subtitle": "Ngay bên cạnh sân khấu, Cầu Hoa Sen LED phản chiếu rực rỡ xuống mặt hồ yên ả.",
+      "duration": 4.2,
+      "motion": "zoom_in_left"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep2_scene4_1798797762984.jpg",
+      "tag": "CẢNH 4 / 4 · DƯ ÂM ĐÊM NHẠC",
+      "subtitle": "Đêm tan nhưng cảm xúc vẫn còn nguyên — ai cũng muốn lưu giữ mãi tuổi trẻ rực rỡ này.",
+      "duration": 4.8,
+      "motion": "pan_up"
+    }
+  ]
+}

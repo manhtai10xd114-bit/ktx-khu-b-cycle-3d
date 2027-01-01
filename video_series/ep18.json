@@ -1,0 +1,41 @@
+{
+  "eyebrow": "TẬP 18 / 20 · SERIES AI ANIME",
+  "title": "Đêm trước ngày chia tay năm cuối",
+  "subtitle": "Những dòng lưu bút trên áo trắng và cái ôm thật chặt trước khi mỗi người một ngả.",
+  "badge": "TẬP 18/20 · 500 AE LÀNG ĐẠI HỌC",
+  "intro_sec": 2.0,
+  "outro_sec": 1.8,
+  "outro_eyebrow": "HẾT TẬP 18 / 20",
+  "outro_title": "Đón xem Tập 19!",
+  "outro_subtitle": "500 Anh Em Làng Đại Học · ĐHQG-HCM",
+  "scenes": [
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep05_exam_1798798106502.jpg",
+      "tag": "CẢNH 1 / 4 · DỌN LẠI TỦ ĐỒ",
+      "subtitle": "Từng tấm ảnh cũ, cuốn giáo trình sờn góc và chiếc vé xe buýt bỗng ùa về bao kỷ niệm.",
+      "duration": 4.2,
+      "motion": "zoom_in_left"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep1_scene2_1798797224084.jpg",
+      "tag": "CẢNH 2 / 4 · CHUYẾN XE ĐẠP CUỐI",
+      "subtitle": "Chậm rãi đạp xe qua từng dãy nhà quen thuộc như muốn ghi nhớ hết mọi góc nhỏ KTX.",
+      "duration": 4.2,
+      "motion": "zoom_out_right"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep2_scene3_1798797759887.jpg",
+      "tag": "CẢNH 3 / 4 · LỜI HẸN GẶP LẠI",
+      "subtitle": "Quán quen đêm cuối cùng — chẳng ai nói nhiều, chỉ lặng lẽ nâng ly chúc nhau bình an.",
+      "duration": 4.2,
+      "motion": "zoom_in_left"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep2_scene4_1798797762984.jpg",
+      "tag": "CẢNH 4 / 4 · ÁNH ĐÈN Ở LẠI",
+      "subtitle": "Đêm trước ngày ra trường, nhìn lên dãy cửa sổ sáng đèn mà thấy thương vô cùng.",
+      "duration": 4.8,
+      "motion": "pan_up"
+    }
+  ]
+}

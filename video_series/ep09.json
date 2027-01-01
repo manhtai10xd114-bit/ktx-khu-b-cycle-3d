@@ -1,0 +1,41 @@
+{
+  "eyebrow": "TẬP 9 / 20 · SERIES AI ANIME",
+  "title": "Phòng KTX 8 người: Chuyện nhỏ hóa to",
+  "subtitle": "Tám cá tính khác nhau chung một căn phòng nhỏ — cãi nhau đó rồi cười ngay đó.",
+  "badge": "TẬP 9/20 · 500 AE LÀNG ĐẠI HỌC",
+  "intro_sec": 2.0,
+  "outro_sec": 1.8,
+  "outro_eyebrow": "HẾT TẬP 9 / 20",
+  "outro_title": "Đón xem Tập 10!",
+  "outro_subtitle": "500 Anh Em Làng Đại Học · ĐHQG-HCM",
+  "scenes": [
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep05_exam_1798798106502.jpg",
+      "tag": "CẢNH 1 / 4 · CUỘC HỌP ĐẦU THÁNG",
+      "subtitle": "Cả phòng ngồi lại chia tiền điện nước, lịch quét nhà và ai là người hay quên tắt quạt.",
+      "duration": 4.2,
+      "motion": "zoom_in_left"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep2_scene2_1798797759410.jpg",
+      "tag": "CẢNH 2 / 4 · BỮA CƠM CHUNG VUI VẺ",
+      "subtitle": "Xong việc là cả đám cùng nhau gọi đồ ăn, mỗi người một câu chuyện quê nhà nghe ấm lòng.",
+      "duration": 4.2,
+      "motion": "zoom_out_right"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep2_scene3_1798797759887.jpg",
+      "tag": "CẢNH 3 / 4 · TÂM SỰ DƯỚI ÁNH ĐÈN",
+      "subtitle": "Chuyện học hành, chuyện gia đình, chuyện tương lai — ở KTX không bao giờ thấy cô đơn.",
+      "duration": 4.2,
+      "motion": "zoom_in_left"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep2_scene4_1798797762984.jpg",
+      "tag": "CẢNH 4 / 4 · NGÔI NHÀ THỨ HAI",
+      "subtitle": "Tám người xa lạ từ khắp mọi miền, bỗng trở thành anh em ruột thịt trong cùng một mái nhà.",
+      "duration": 4.8,
+      "motion": "pan_up"
+    }
+  ]
+}
