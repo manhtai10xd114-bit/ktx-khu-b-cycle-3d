@@ -1,10 +1,6 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
-import { EffectComposer } from 'three/examples/jsm/postprocessing/EffectComposer.js';
-import { RenderPass } from 'three/examples/jsm/postprocessing/RenderPass.js';
-import { UnrealBloomPass } from 'three/examples/jsm/postprocessing/UnrealBloomPass.js';
-import { OutputPass } from 'three/examples/jsm/postprocessing/OutputPass.js';
 
 import { LANDMARK_PRESETS } from './modules/config.js';
 import { createEnvironment } from './modules/environment.js';
@@ -12,6 +8,8 @@ import { buildDormitories } from './modules/dorms.js';
 import { buildStageAndSports } from './modules/stageComplex.js';
 import { buildLandmarksAndRoads } from './modules/landmarks.js';
 import { createCyclingWorld } from './modules/cyclingWorld.js';
+import { createArtStyleManager, STYLE_ORDER, STYLE_LABELS } from './modules/artStyle.js';
+import { createParallaxBackground } from './modules/parallaxBackground.js';
 import { createUI } from './modules/ui.js';
 import { runRobotQA } from './modules/robotTest.js';
 
@@ -59,26 +57,16 @@ controls.maxDistance = 460;
 controls.target.set(-54, 1.5, 86);
 controls.enabled = false;
 
-// Selective Post-Processing (Active on sunset / bluehour / night for cinematic LED glow;
-// crisp native MSAA direct rendering in daylight for architectural photo clarity)
-const rtSamples = !isSoftwareGPU && renderer.capabilities.isWebGL2 ? 4 : 0;
-const composerTarget = new THREE.WebGLRenderTarget(
-  window.innerWidth,
-  window.innerHeight,
-  { type: isSoftwareGPU ? THREE.UnsignedByteType : THREE.HalfFloatType, samples: rtSamples }
-);
-const composer = new EffectComposer(renderer, composerTarget);
-const renderPass = new RenderPass(scene, camera);
-const bloomPass = new UnrealBloomPass(
-  new THREE.Vector2(window.innerWidth, window.innerHeight),
-  0.32,
-  0.42,
-  0.92
-);
-const outputPass = new OutputPass();
-composer.addPass(renderPass);
-composer.addPass(bloomPass);
-composer.addPass(outputPass);
+// Stylized Art Style & Retina/HiDPI Render Pipeline (default: Cel-shaded)
+const urlParamsInit = new URLSearchParams(window.location.search);
+const dprOverride = urlParamsInit.get('dpr') ? Number(urlParamsInit.get('dpr')) : null;
+const styleManager = createArtStyleManager(scene, renderer, camera, {
+  isSoftwareGPU,
+  dprOverride,
+  maxDpr: 2.5
+});
+const parallaxBg = createParallaxBackground(scene);
+let horizonInstancedMeshes = [];
 
 // Application State
 const state = {
@@ -89,7 +77,7 @@ const state = {
   stageVisible: true,
   lotusVisible: false,
   hudHidden: false,
-  useBloom: false
+  artStyle: 'cel' // 'cel' | 'pixel' | 'vector' | 'real'
 };
 
 // Keyboard state
@@ -118,6 +106,10 @@ const ui = createUI(uiRoot, {
   onWeather: (w) => setWeather(w, false),
   onToggleStage: () => setStageVisible(!state.stageVisible),
   onToggleLotus: () => setLotusVisible(!state.lotusVisible),
+  onCycleStyle: () => {
+    const next = cycleArtStyle();
+    ui.showToast(`Phong cách: ${STYLE_LABELS[next]} (Phím V)`, 1800);
+  },
   onBell: () => {
     if (cycling) {
       cycling.ringBell();
@@ -136,30 +128,38 @@ function nightFactorFor(mode) {
   return 0.0;
 }
 
+function syncHorizonRings(style) {
+  const show3DRings = style === 'real';
+  for (const m of horizonInstancedMeshes) {
+    m.visible = show3DRings;
+  }
+}
+
+function setArtStyle(style) {
+  const valid = STYLE_ORDER.includes(style) ? style : 'cel';
+  state.artStyle = valid;
+  styleManager.setStyle(valid);
+  parallaxBg.setStyle(valid);
+  syncHorizonRings(valid);
+  parallaxBg.update(1.2, camera);
+  renderer.shadowMap.needsUpdate = true;
+  ui.syncActiveButtons(state);
+  return valid;
+}
+
+function cycleArtStyle() {
+  const idx = STYLE_ORDER.indexOf(state.artStyle);
+  const next = STYLE_ORDER[(idx + 1) % STYLE_ORDER.length];
+  return setArtStyle(next);
+}
+
 function syncLightingModules(mode) {
   const nf = nightFactorFor(mode);
   if (dorms) dorms.setNightEmission(nf);
   if (stage) stage.setNightLights(nf);
   if (landmarks) landmarks.setNightLights(nf);
-
-  if (mode === 'night') {
-    state.useBloom = true;
-    bloomPass.strength = 0.62;
-    bloomPass.radius = 0.52;
-    bloomPass.threshold = 0.64;
-  } else if (mode === 'bluehour') {
-    state.useBloom = true;
-    bloomPass.strength = 0.40;
-    bloomPass.radius = 0.46;
-    bloomPass.threshold = 0.72;
-  } else if (mode === 'sunset') {
-    state.useBloom = true;
-    bloomPass.strength = 0.22;
-    bloomPass.radius = 0.40;
-    bloomPass.threshold = 0.88;
-  } else {
-    state.useBloom = false;
-  }
+  styleManager.setNightFactor(nf);
+  parallaxBg.setTimeOfDay(mode);
 }
 
 function setTimeOfDay(mode, immediate = false) {
@@ -352,11 +352,7 @@ function updateCamera(dt) {
 }
 
 function renderOnce() {
-  if (state.useBloom) {
-    composer.render();
-  } else {
-    renderer.render(scene, camera);
-  }
+  styleManager.render();
 }
 
 async function executeRobotQA(showModal = false) {
@@ -370,6 +366,7 @@ async function executeRobotQA(showModal = false) {
     setWeather,
     setStageVisible,
     setLotusVisible,
+    setStyle: setArtStyle,
     renderOnce,
     getAppState: () => ({ ...state })
   });
@@ -426,6 +423,9 @@ window.addEventListener('keydown', (e) => {
     setStageVisible(!state.stageVisible);
   } else if (k === 'l') {
     setLotusVisible(!state.lotusVisible);
+  } else if (k === 'v') {
+    const next = cycleArtStyle();
+    ui.showToast(`Phong cách: ${STYLE_LABELS[next]} (Phím V)`, 1800);
   } else if (k === 'p') {
     capturePhoto();
   } else if (k === 'h') {
@@ -447,9 +447,7 @@ window.addEventListener('resize', () => {
   const h = window.innerHeight;
   camera.aspect = w / h;
   camera.updateProjectionMatrix();
-  renderer.setSize(w, h);
-  composer.setSize(w, h);
-  bloomPass.resolution.set(w, h);
+  styleManager.resize(w, h);
 });
 
 async function boot() {
@@ -494,6 +492,15 @@ async function boot() {
   ui.setProgress(88, 'Agent 5 · Lắp đặt 10 Trạm Xe Đạp KTX, Xe Điện & Sinh Viên...');
   cycling = await createCyclingWorld(scene, gltfLoader, allColliders);
 
+  // Locate distant horizon ring InstancedMeshes inside CampusCourtyardGrounds
+  // so stylized parallax layers replace them cleanly without duplication
+  const grounds = scene.getObjectByName('CampusCourtyardGrounds');
+  if (grounds) {
+    grounds.traverse((obj) => {
+      if (obj.isInstancedMesh) horizonInstancedMeshes.push(obj);
+    });
+  }
+
   // Adaptive shadow optimization for software/low-end GPUs (real GPUs keep full 2048px live shadows)
   if ((isSoftwareGPU || staticMode) && env && env.sunLight) {
     env.sunLight.shadow.mapSize.set(staticMode ? 2048 : 1024, staticMode ? 2048 : 1024);
@@ -505,11 +512,12 @@ async function boot() {
     renderer.shadowMap.needsUpdate = true;
   }
 
-  // Apply URL query parameters if provided (?preset=&time=&weather=&lotus=&stage=&hud=&qa=1&static=1)
+  // Apply URL query parameters if provided (?preset=&time=&weather=&lotus=&stage=&style=&hud=&qa=1&static=1&dpr=)
   const initTime = params.get('time') || 'day';
   const initWeather = params.get('weather') || 'dry';
   const initStage = params.has('stage') ? params.get('stage') !== '0' : true;
   const initLotus = params.get('lotus') === '1';
+  const initStyle = params.get('style') || 'cel';
   const initPreset = params.get('preset') || 'cycle';
   const initHudHidden = params.get('hud') === '0';
   const autoRunQA = params.get('qa') === '1';
@@ -518,6 +526,7 @@ async function boot() {
   setWeather(initWeather, true);
   setStageVisible(initStage);
   setLotusVisible(initLotus);
+  setArtStyle(initStyle);
   applyPreset(initPreset, true);
   if (initHudHidden) {
     state.hudHidden = true;
@@ -532,12 +541,13 @@ async function boot() {
     ]);
   }
 
-  // Sync camera/env/traffic/flags cleanly and render initial frame
+  // Sync camera/env/traffic/flags/parallax cleanly and render initial frame
   const isInitNight = state.timeOfDay === 'night' || state.timeOfDay === 'bluehour';
   cycling.update(0.016, 1.2, {}, isInitNight);
   updateCamera(0.016);
   env.update(0.016, 1.2, focusPos);
   landmarks.update(1.2);
+  parallaxBg.update(1.2, camera);
   ui.updateTelemetry(cycling.getTelemetry());
   renderer.shadowMap.needsUpdate = true;
   renderOnce();
@@ -555,6 +565,9 @@ async function boot() {
     isSoftwareGPU,
     staticMode,
     getState: () => ({ ...state }),
+    getRenderInfo: () => styleManager.getInfo(),
+    setStyle: setArtStyle,
+    cycleStyle: cycleArtStyle,
     setTimeOfDay,
     setWeather,
     setStageVisible,
@@ -598,6 +611,7 @@ async function boot() {
       updateCamera(0.016);
       env.update(0.016, 1.2, focusPos);
       landmarks.update(1.2);
+      parallaxBg.update(1.2, camera);
       renderer.shadowMap.needsUpdate = true;
       renderOnce();
     };
@@ -635,6 +649,7 @@ async function boot() {
     updateCamera(dt);
     env.update(dt, elapsed, focusPos);
     landmarks.update(elapsed);
+    parallaxBg.update(elapsed, camera);
 
     if (isSoftwareGPU && frameCount % 4 === 0) {
       renderer.shadowMap.needsUpdate = true;

@@ -67,6 +67,7 @@ export function createUI(rootEl, handlers) {
         <div class="hud-divider"></div>
         <button class="hud-btn accent-ok active" id="btn-stage" title="Bật/tắt Sân Khấu (T)">🎭</button>
         <button class="hud-btn accent-ok" id="btn-lotus" title="Bật/tắt Cầu Hoa Sen LED (L)">🪷</button>
+        <button class="hud-btn accent-style active" id="btn-style" title="Đổi phong cách đồ họa Cel / Pixel / Vector / Thực tế (Phím V)">🎨 Cel</button>
         <button class="hud-btn" id="btn-bell" title="Rung chuông (B)">🔔</button>
         <button class="hud-btn" id="btn-photo" title="Chụp ảnh PNG (P)">📷</button>
         <button class="hud-btn accent-qa" id="btn-qa" title="Chạy Robot QA 10 trạm & 0 lấn đường">🤖 QA</button>
@@ -95,6 +96,14 @@ export function createUI(rootEl, handlers) {
   const qaLogEl = rootEl.querySelector('#qa-log');
   const btnStage = rootEl.querySelector('#btn-stage');
   const btnLotus = rootEl.querySelector('#btn-lotus');
+  const btnStyle = rootEl.querySelector('#btn-style');
+
+  const STYLE_SHORT = {
+    cel: '🎨 Cel',
+    pixel: '👾 Pixel',
+    vector: '✏️ Vector',
+    real: '📷 Thực'
+  };
 
   let toastTimer = null;
 
@@ -131,6 +140,10 @@ export function createUI(rootEl, handlers) {
     });
     btnStage.classList.toggle('active', Boolean(state.stageVisible));
     btnLotus.classList.toggle('active', Boolean(state.lotusVisible));
+    if (btnStyle && state.artStyle) {
+      btnStyle.textContent = STYLE_SHORT[state.artStyle] || '🎨 Cel';
+      btnStyle.classList.toggle('active', state.artStyle !== 'real');
+    }
   }
 
   function updateTelemetry(t) {
@@ -183,6 +196,7 @@ export function createUI(rootEl, handlers) {
   });
   btnStage.addEventListener('click', () => handlers.onToggleStage());
   btnLotus.addEventListener('click', () => handlers.onToggleLotus());
+  if (btnStyle) btnStyle.addEventListener('click', () => handlers.onCycleStyle && handlers.onCycleStyle());
   rootEl.querySelector('#btn-bell').addEventListener('click', () => handlers.onBell());
   rootEl.querySelector('#btn-photo').addEventListener('click', () => handlers.onPhoto());
   rootEl.querySelector('#btn-qa').addEventListener('click', () => handlers.onRunQA());

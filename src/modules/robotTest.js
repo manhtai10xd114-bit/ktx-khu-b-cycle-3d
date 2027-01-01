@@ -132,8 +132,20 @@ export async function runRobotQA(ctx) {
   } catch (err) {
     errors.push(`LotusToggle: ${err?.message || err}`);
   }
+  if (typeof ctx.setStyle === 'function') {
+    const styles = ['cel', 'pixel', 'vector', 'real'];
+    for (const s of styles) {
+      try {
+        ctx.setStyle(s);
+        modeChecksPassed++;
+      } catch (err) {
+        errors.push(`Style(${s}): ${err?.message || err}`);
+      }
+    }
+    ctx.setStyle(savedState.artStyle || 'cel');
+  }
 
-  logs.push(`[${modeChecksPassed === totalModeChecks ? 'PASS' : 'FAIL'}] Kiểm tra 4 ánh sáng, 3 thời tiết & 2 chuyển đổi công trình: ${modeChecksPassed}/${totalModeChecks}.`);
+  logs.push(`[${modeChecksPassed === totalModeChecks + (typeof ctx.setStyle === 'function' ? 4 : 0) ? 'PASS' : 'FAIL'}] Kiểm tra 4 ánh sáng, 3 thời tiết, 2 công trình & ${typeof ctx.setStyle === 'function' ? '4 phong cách đồ họa' : 'toggles'}: ${modeChecksPassed}/${totalModeChecks + (typeof ctx.setStyle === 'function' ? 4 : 0)}.`);
 
   // Restore original state cleanly
   ctx.setTimeOfDay(savedEnv.timeOfDay || 'day', true);
@@ -144,10 +156,11 @@ export async function runRobotQA(ctx) {
 
   const renderInfo = ctx.renderer.info.render;
   const durationMs = Math.round(performance.now() - startedAt);
+  const effectiveTotalChecks = totalModeChecks + (typeof ctx.setStyle === 'function' ? 4 : 0);
   const allPassed =
     roadViolations.length === 0 &&
     stationsPassed === BIKE_STATIONS.length &&
-    modeChecksPassed === totalModeChecks &&
+    modeChecksPassed === effectiveTotalChecks &&
     errors.length === 0;
 
   logs.push(
@@ -164,7 +177,7 @@ export async function runRobotQA(ctx) {
     totalStations: BIKE_STATIONS.length,
     stationResults,
     modeChecksPassed,
-    totalModeChecks,
+    totalModeChecks: effectiveTotalChecks,
     drawCalls: renderInfo.calls,
     triangles: renderInfo.triangles,
     errors,

@@ -42,6 +42,10 @@ html, body {
 #app-canvas:active {
   cursor: grabbing;
 }
+body.style-pixel #app-canvas {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
 
 #ui-root {
   position: fixed;
@@ -370,6 +374,13 @@ body.hud-hidden #ui-root {
   background: rgba(34, 197, 94, 0.22);
   border-color: rgba(34, 197, 94, 0.52);
   color: #dcfce7;
+}
+
+.hud-btn.accent-style.active {
+  background: rgba(168, 85, 247, 0.24);
+  border-color: rgba(192, 132, 252, 0.6);
+  color: #f3e8ff;
+  font-weight: 600;
 }
 
 .hud-btn.accent-qa {
