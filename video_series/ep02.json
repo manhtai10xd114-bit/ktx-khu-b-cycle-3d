@@ -1,0 +1,41 @@
+{
+  "eyebrow": "TẬP 2 · PHIM NGẮN HOẠT HÌNH AI",
+  "title": "Khu Ăn Uống Làng Đại Học",
+  "subtitle": "Chiều tan học bụng đói cồn cào — cả hội 500 anh em kéo nhau oanh tạc thiên đường ẩm thực sinh viên Thủ Đức.",
+  "badge": "TẬP 2 · KHU ĂN UỐNG LÀNG ĐẠI HỌC",
+  "intro_sec": 3.0,
+  "outro_sec": 2.8,
+  "outro_eyebrow": "HẾT TẬP 2 · SERIES 500 AE LÀNG ĐẠI HỌC",
+  "outro_title": "Đón xem Tập 3!",
+  "outro_subtitle": "Khám phá bản 3D tương tác tại manhtai10xd114-bit.github.io/ktx-khu-b-cycle-3d",
+  "scenes": [
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep2_scene1_1798797758526.jpg",
+      "tag": "CẢNH 1 / 4 · PHỐ ĂN VẶT LÊN ĐÈN",
+      "subtitle": "Vừa tan tiết chiều, cả dãy quán xiên nướng, bánh tráng nướng và trà sữa đã tỏa khói thơm lừng khắp hẻm.",
+      "duration": 6.5,
+      "motion": "zoom_in_left"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep2_scene2_1798797759410.jpg",
+      "tag": "CẢNH 2 / 4 · QUÁN CƠM SINH VIÊN",
+      "subtitle": "Một bàn đầy ắp cơm tấm sườn bì chả, tô phở nóng hổi, chả giò giòn rụm — vừa ăn vừa cười rôm rả.",
+      "duration": 6.5,
+      "motion": "zoom_out_right"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep2_scene3_1798797759887.jpg",
+      "tag": "CẢNH 3 / 4 · TRÀ ĐÁ ĐÊM KHUYA",
+      "subtitle": "Đêm xuống, ngồi ghế nhựa vỉa hè dưới ánh đèn dây vàng, chém gió xuyên màn đêm cùng ly trà đá mát lạnh.",
+      "duration": 6.5,
+      "motion": "zoom_in_left"
+    },
+    {
+      "image": "/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/0a3bcaa0-64d7-4462-8980-df9f33464a9f/langdh_ep2_scene4_1798797762984.jpg",
+      "tag": "CẢNH 4 / 4 · ĐƯỜNG VỀ KTX KHU B",
+      "subtitle": "Tay cầm ly trà sữa, bịch đồ ăn vặt, cả hội no căng bụng rảo bước về KTX dưới ánh trăng Làng Đại học.",
+      "duration": 7.5,
+      "motion": "pan_up"
+    }
+  ]
+}
